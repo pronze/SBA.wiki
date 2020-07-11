@@ -29,6 +29,6 @@ That's it, you've setup the addon. Fairly simple isn't it?
 If you're upgrading from an older version of the addon make sure to do /bwaddon upgrade each time you join the server!, this step must not be neglected.
 Always use the latest version from bedwars, if possible from their jenkins site.
 
-If you require help, join the [discord](https://discord.gg/4xB54Ts) page, I will not be active in the spigot site that's why.
+If you require help, join the [discord](https://discord.gg/4xB54Ts) page because I'm rarely active in the spigot site.
 
 
