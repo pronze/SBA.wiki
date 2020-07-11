@@ -21,7 +21,7 @@ If you already have created a map before, reset the spawners by doing /bw admin 
 - /bw admin <mapname> spawner add emerald
 
 ## Step 3
-To enable party support just download parties from the [spigot](https://www.spigotmc.org/resources/parties-an-advanced-parties-manager.3709/) spigot site (Make sure to install LastLoginAPI too or parties won't work) 
+To enable party support just download parties from the [spigot](https://www.spigotmc.org/resources/parties-an-advanced-parties-manager.3709/) site (Make sure to install LastLoginAPI too or parties won't work) 
 
 That's it, you've setup the addon. Fairly simple isn't it?
 
