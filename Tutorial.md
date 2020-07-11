@@ -26,6 +26,8 @@ To enable party support just download parties from the [spigot](https://www.spig
 That's it, you've setup the addon. Fairly simple isn't it?
 
 # READ THIS
+**Always make sure you update SBAHypixelify to the latest version
+
 If you're upgrading from an older version of the addon make sure to do /bwaddon upgrade each time you join the server!, this step must not be neglected.
 Always use the latest version from bedwars, if possible from their jenkins site.
 
