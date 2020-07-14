@@ -9,16 +9,16 @@ The setup is fairly simple, just download the addon from [spigot](https://www.sp
 ## Step 1
 Make sure you have 2 shop entities, namely Store and UpgradeShop. To add these entities in game you need to do the following commands
 
-- /bw admin <mapname> store add Store shop.yml false
-- /bw admin <mapname> store add TeamUpgrades upgradeShop.yml false
+- /bw admin (mapname) store add Store shop.yml false
+- /bw admin (mapname) store add TeamUpgrades upgradeShop.yml false
 
 ## Step 2
-If you already have created a map before, reset the spawners by doing /bw admin <mapname> spawner reset then add in the following resources -> iron, gold, diamond, emerald spawners.
+If you already have created a map before, reset the spawners by doing /bw admin (mapname) spawner reset then add in the following resources -> iron, gold, diamond, emerald spawners.
 
-- /bw admin <mapname> spawner add iron
-- /bw admin <mapname> spawner add gold
-- /bw admin <mapname> spawner add diamond
-- /bw admin <mapname> spawner add emerald
+- /bw admin (mapname) spawner add iron
+- /bw admin (mapname) spawner add gold
+- /bw admin (mapname) spawner add diamond
+- /bw admin (mapname) spawner add emerald
 
 ## Step 3
 To enable party support just download parties from the [spigot](https://www.spigotmc.org/resources/parties-an-advanced-parties-manager.3709/) site (Make sure to install LastLoginAPI too or parties won't work) 
