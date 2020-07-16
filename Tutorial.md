@@ -30,7 +30,3 @@ That's it, you've setup the addon. Fairly simple isn't it?
 
 If you're upgrading from an older version of the addon make sure to do /bwaddon upgrade each time you upgrade, this step must not be neglected.
 Always use the latest version from bedwars, if possible from their [jenkins](https://ci.screamingsandals.org/job/BedWars-0.x.x/) page.
-
-If you require help, join the [discord](https://discord.gg/4xB54Ts) page because I'm rarely active in the spigot site.
-
-
