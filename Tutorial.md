@@ -1,6 +1,6 @@
 # Introduction
 
-This is an addon to the Screaming Bedwars plugin. It's main goal is to hypixelify the gameplay elements of the plugin while making sure user effort is less. Currently it soft depends on PlaceholderAPI, Citizens. Make sure to get all those 3 plugins to ensure smooth gameplay.
+This is an addon to the Screaming Bedwars plugin. It's main goal is to hypixelify the gameplay elements of the plugin while making sure user effort is less. Currently it soft depends on PlaceholderAPI, Citizens. Make sure to both these plugins to ensure smooth gameplay.
 
 # Setup
 
