@@ -1,6 +1,6 @@
 # Introduction
 
-This is an addon to the Screaming Bedwars plugin. It's main goal is to hypixelify the gameplay elements of the plugin while making sure user effort is less. Currently it depends on PlaceholderAPI and ProtoclLib. Make sure to get both these plugins to ensure smooth gameplay.
+This is an addon to the Screaming Bedwars plugin. It's main goal is to hypixelify the gameplay elements of the plugin while making sure user effort is less. Currently it depends on PlaceholderAPI and ProtocolLib. Make sure to get both these plugins to ensure smooth gameplay.
 
 # Setup
 
